@@ -197,4 +197,4 @@ Browser verification covers registration, login/logout, separate patient histori
 
 ## AI usage
 
-OpenAI Codex was used as an LLM assistant for high-level architecture planning, implementation, interface styling, tests, and documentation. Verification included the automated test suite, TypeScript checks, production builds, and browser walkthroughs. Subsequent revisions addressed account ownership, profile persistence, submission failures, timezone calculations, schema migration safety, and CSV handling.
+OpenAI LLM assistance was used for high-level architecture planning, implementation, interface styling, tests, and documentation. Verification included the automated test suite, TypeScript checks, production builds, and browser walkthroughs. Subsequent revisions addressed account ownership, profile persistence, submission failures, timezone calculations, schema migration safety, and CSV handling.
