@@ -197,4 +197,10 @@ Browser verification covers registration, login/logout, separate patient histori
 
 ## AI usage
 
-OpenAI LLM assistance was used for high-level architecture planning, implementation, interface styling, tests, and documentation. Verification included the automated test suite, TypeScript checks, production builds, and browser walkthroughs. Subsequent revisions addressed account ownership, profile persistence, submission failures, timezone calculations, schema migration safety, and CSV handling.
+AI assistance was used during development:
+
+- **Google Gemma 4 (local LLM):** high-level architecture exploration and planning.
+- **OpenAI LLM:** assistance with architecture, implementation, interface styling, tests, and documentation.
+- **Antigravity IDE:** coding and editing workspace.
+
+Verification included the automated test suite, TypeScript checks, production builds, and browser walkthroughs. Subsequent revisions addressed account ownership, profile persistence, submission failures, timezone calculations, schema migration safety, and CSV handling.
